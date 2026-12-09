@@ -1,0 +1,1679 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ left": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sisa %@"
+          }
+        }
+      }
+    },
+    "%@ of %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ of %2$@"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ dari %2$@"
+          }
+        }
+      }
+    },
+    "%@ · Sign in and play it in the Guided Browser to download.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Masuk dan putar di Browser Terpandu untuk mengunduh."
+          }
+        }
+      }
+    },
+    "%@/s": {
+      "shouldTranslate": false
+    },
+    "%lld formats": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld format"
+          }
+        }
+      }
+    },
+    "%lld fps": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld fps"
+          }
+        }
+      }
+    },
+    "%lld in progress": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld sedang berjalan"
+          }
+        }
+      }
+    },
+    "%lld qualities available": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld kualitas tersedia"
+          }
+        }
+      }
+    },
+    "/opt/homebrew/bin/ffmpeg": {
+      "shouldTranslate": false
+    },
+    "A stream segment couldn’t be decrypted.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salah satu segmen stream tidak bisa didekripsi."
+          }
+        }
+      }
+    },
+    "Added": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ditambahkan"
+          }
+        }
+      }
+    },
+    "Added to Downloads": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ditambahkan ke Unduhan"
+          }
+        }
+      }
+    },
+    "After downloading": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setelah mengunduh"
+          }
+        }
+      }
+    },
+    "All Downloads": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semua Unduhan"
+          }
+        }
+      }
+    },
+    "Already downloaded": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sudah diunduh"
+          }
+        }
+      }
+    },
+    "Always use MP4, even at a lower resolution": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selalu gunakan MP4, meskipun resolusinya lebih rendah"
+          }
+        }
+      }
+    },
+    "Any app or script can hand links to Scoopy with this URL scheme.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikasi atau skrip apa pun bisa mengirim tautan ke Scoopy lewat skema URL ini."
+          }
+        }
+      }
+    },
+    "Ask Every Time": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanya Setiap Kali"
+          }
+        }
+      }
+    },
+    "Audio": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio"
+          }
+        }
+      }
+    },
+    "Audio Only": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio Saja"
+          }
+        }
+      }
+    },
+    "Audio format": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format audio"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kembali"
+          }
+        }
+      }
+    },
+    "Best": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terbaik"
+          }
+        }
+      }
+    },
+    "Best Available": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terbaik yang Tersedia"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batal"
+          }
+        }
+      }
+    },
+    "Cancelled": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dibatalkan"
+          }
+        }
+      }
+    },
+    "Captured Media": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Media Tertangkap"
+          }
+        }
+      }
+    },
+    "Choose": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih"
+          }
+        }
+      }
+    },
+    "Choose Quality for Link from Clipboard…": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih Kualitas untuk Tautan dari Papan Klip…"
+          }
+        }
+      }
+    },
+    "Choose Quality…": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih Kualitas…"
+          }
+        }
+      }
+    },
+    "Choose a Quality": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih Kualitas"
+          }
+        }
+      }
+    },
+    "Choose the quality before downloading": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih kualitas sebelum mengunduh"
+          }
+        }
+      }
+    },
+    "Choose…": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih…"
+          }
+        }
+      }
+    },
+    "Chrome, Arc, Edge, Brave": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chrome, Arc, Edge, Brave"
+          }
+        }
+      }
+    },
+    "Clear Finished": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bersihkan yang Selesai"
+          }
+        }
+      }
+    },
+    "Clear List": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kosongkan Daftar"
+          }
+        }
+      }
+    },
+    "Comma-separated language codes, in order. Used when a video offers several audio tracks.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kode bahasa dipisah koma, sesuai urutan prioritas. Dipakai saat video punya beberapa trek audio."
+          }
+        }
+      }
+    },
+    "Completed": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selesai"
+          }
+        }
+      }
+    },
+    "Convert to MP4": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ubah ke MP4"
+          }
+        }
+      }
+    },
+    "Copied to “%@”. Select this folder with Load unpacked.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disalin ke “%@”. Pilih folder ini lewat Load unpacked."
+          }
+        }
+      }
+    },
+    "Copy Link": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salin Tautan"
+          }
+        }
+      }
+    },
+    "Custom Limit": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batas Khusus"
+          }
+        }
+      }
+    },
+    "Custom location": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokasi khusus"
+          }
+        }
+      }
+    },
+    "Detect videos in copied links": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deteksi video di tautan yang disalin"
+          }
+        }
+      }
+    },
+    "Dismiss": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutup"
+          }
+        }
+      }
+    },
+    "Download": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh"
+          }
+        }
+      }
+    },
+    "Download %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh %@"
+          }
+        }
+      }
+    },
+    "Download (⌥-click to choose quality)": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh (⌥-klik untuk memilih kualitas)"
+          }
+        }
+      }
+    },
+    "Download Again": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh Lagi"
+          }
+        }
+      }
+    },
+    "Download Complete": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduhan Selesai"
+          }
+        }
+      }
+    },
+    "Download Failed": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduhan Gagal"
+          }
+        }
+      }
+    },
+    "Download Link from Clipboard": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh Tautan dari Papan Klip"
+          }
+        }
+      }
+    },
+    "Download This Page": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh Halaman Ini"
+          }
+        }
+      }
+    },
+    "Download failed.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduhan gagal."
+          }
+        }
+      }
+    },
+    "Download subtitles when available": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh subtitel jika tersedia"
+          }
+        }
+      }
+    },
+    "Downloaded": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terunduh"
+          }
+        }
+      }
+    },
+    "Downloaded · %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terunduh · %@"
+          }
+        }
+      }
+    },
+    "Downloads": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduhan"
+          }
+        }
+      }
+    },
+    "Downloads in progress appear here.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduhan yang sedang berjalan muncul di sini."
+          }
+        }
+      }
+    },
+    "Everything downloaded fine.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semua berhasil diunduh."
+          }
+        }
+      }
+    },
+    "Extensions": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekstensi"
+          }
+        }
+      }
+    },
+    "Extract Audio Only": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambil Audionya Saja"
+          }
+        }
+      }
+    },
+    "FFmpeg": {
+      "shouldTranslate": false
+    },
+    "FFmpeg combines separate audio and video, converts streams to MP4, and extracts audio. Install it with `brew install ffmpeg`. Without it, Scoopy still downloads MP4 streams using built-in macOS tools.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg menggabungkan audio dan video yang terpisah, mengubah stream ke MP4, dan mengambil audio. Pasang dengan `brew install ffmpeg`. Tanpa FFmpeg, Scoopy tetap bisa mengunduh stream MP4 memakai alat bawaan macOS."
+          }
+        }
+      }
+    },
+    "FFmpeg isn’t available. Install it with Homebrew or choose its location in Settings.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg tidak tersedia. Pasang lewat Homebrew atau pilih lokasinya di Pengaturan."
+          }
+        }
+      }
+    },
+    "Failed": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gagal"
+          }
+        }
+      }
+    },
+    "Finding the original video…": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mencari video aslinya…"
+          }
+        }
+      }
+    },
+    "Finished downloads appear here.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduhan yang selesai muncul di sini."
+          }
+        }
+      }
+    },
+    "Finishing…": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menyelesaikan…"
+          }
+        }
+      }
+    },
+    "Forward": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maju"
+          }
+        }
+      }
+    },
+    "General": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umum"
+          }
+        }
+      }
+    },
+    "Guided Browser": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browser Terpandu"
+          }
+        }
+      }
+    },
+    "Height": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tinggi"
+          }
+        }
+      }
+    },
+    "Hold ⌥ while clicking Download to choose the quality for a single link.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tahan ⌥ saat mengeklik Unduh untuk memilih kualitas satu tautan."
+          }
+        }
+      }
+    },
+    "In Progress": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sedang Berjalan"
+          }
+        }
+      }
+    },
+    "Install Extension…": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasang Ekstensi…"
+          }
+        }
+      }
+    },
+    "Keep Original Format": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pertahankan Format Asli"
+          }
+        }
+      }
+    },
+    "Let Scoopy look for media on the current page": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biarkan Scoopy mencari media di halaman ini"
+          }
+        }
+      }
+    },
+    "Library": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pustaka"
+          }
+        }
+      }
+    },
+    "Live streams aren’t supported yet.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siaran langsung belum didukung."
+          }
+        }
+      }
+    },
+    "Loading page": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memuat halaman"
+          }
+        }
+      }
+    },
+    "Looking for media…": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mencari media…"
+          }
+        }
+      }
+    },
+    "M4A (AAC)": {
+      "shouldTranslate": false
+    },
+    "MP3": {
+      "shouldTranslate": false
+    },
+    "MP4 Video": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video MP4"
+          }
+        }
+      }
+    },
+    "Maximum size": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukuran maksimum"
+          }
+        }
+      }
+    },
+    "More": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lainnya"
+          }
+        }
+      }
+    },
+    "No Completed Downloads": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum Ada Unduhan Selesai"
+          }
+        }
+      }
+    },
+    "No Failed Downloads": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Ada Unduhan Gagal"
+          }
+        }
+      }
+    },
+    "No Media Yet": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum Ada Media"
+          }
+        }
+      }
+    },
+    "No downloadable media was found on this page. Try the Guided Browser.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada media yang bisa diunduh di halaman ini. Coba Browser Terpandu."
+          }
+        }
+      }
+    },
+    "No link found in the text": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada tautan di teks itu"
+          }
+        }
+      }
+    },
+    "Not found": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ditemukan"
+          }
+        }
+      }
+    },
+    "Nothing Downloading": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Ada yang Diunduh"
+          }
+        }
+      }
+    },
+    "Notify when downloads finish": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beri tahu saat unduhan selesai"
+          }
+        }
+      }
+    },
+    "Open": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka"
+          }
+        }
+      }
+    },
+    "Open Page in Browser": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Halaman di Browser"
+          }
+        }
+      }
+    },
+    "Open Safari Extension Settings": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Pengaturan Ekstensi Safari"
+          }
+        }
+      }
+    },
+    "Open in Guided Browser": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka di Browser Terpandu"
+          }
+        }
+      }
+    },
+    "Open the Guided Browser to capture media while you browse": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Browser Terpandu untuk menangkap media saat menjelajah"
+          }
+        }
+      }
+    },
+    "Original": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asli"
+          }
+        }
+      }
+    },
+    "Original Format": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format Asli"
+          }
+        }
+      }
+    },
+    "Other Apps": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikasi Lain"
+          }
+        }
+      }
+    },
+    "Paste a Link to Start": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempel Tautan untuk Mulai"
+          }
+        }
+      }
+    },
+    "Paste a link to download": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempel tautan untuk diunduh"
+          }
+        }
+      }
+    },
+    "Pause": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeda"
+          }
+        }
+      }
+    },
+    "Pause All": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeda Semua"
+          }
+        }
+      }
+    },
+    "Pause between downloads: %lld s": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeda antar unduhan: %lld dtk"
+          }
+        }
+      }
+    },
+    "Paused": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dijeda"
+          }
+        }
+      }
+    },
+    "Play the video on the page. Media it loads shows up here.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Putar video di halaman. Media yang dimuatnya akan muncul di sini."
+          }
+        }
+      }
+    },
+    "Player": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pemutar"
+          }
+        }
+      }
+    },
+    "Post-Processing": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pascaproses"
+          }
+        }
+      }
+    },
+    "Post-processing failed: %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pascaproses gagal: %@"
+          }
+        }
+      }
+    },
+    "Prefer MP4 when resolutions are equal": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utamakan MP4 jika resolusinya sama"
+          }
+        }
+      }
+    },
+    "Preferred audio languages": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bahasa audio pilihan"
+          }
+        }
+      }
+    },
+    "Preferred quality": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kualitas pilihan"
+          }
+        }
+      }
+    },
+    "Press ⌘V, drop a link here, or use the field above. Scoopy finds the video on the page and saves it to your Downloads folder.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekan ⌘V, letakkan tautan di sini, atau pakai kolom di atas. Scoopy mencari video di halaman itu dan menyimpannya ke folder Unduhan."
+          }
+        }
+      }
+    },
+    "Quality": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kualitas"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus"
+          }
+        }
+      }
+    },
+    "Remove from List": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus dari Daftar"
+          }
+        }
+      }
+    },
+    "Resume": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lanjutkan"
+          }
+        }
+      }
+    },
+    "Resume All": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lanjutkan Semua"
+          }
+        }
+      }
+    },
+    "Retry": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coba Lagi"
+          }
+        }
+      }
+    },
+    "Reveal in Finder": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilkan di Finder"
+          }
+        }
+      }
+    },
+    "Safari": {
+      "shouldTranslate": false
+    },
+    "Save as": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simpan sebagai"
+          }
+        }
+      }
+    },
+    "Save downloads to": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simpan unduhan ke"
+          }
+        }
+      }
+    },
+    "Scoopy Video": {
+      "shouldTranslate": false
+    },
+    "Search downloads": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cari unduhan"
+          }
+        }
+      }
+    },
+    "Search or enter website": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cari atau masukkan situs"
+          }
+        }
+      }
+    },
+    "Show in Finder": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilkan di Finder"
+          }
+        }
+      }
+    },
+    "Show the downloads list (⌘0)": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilkan daftar unduhan (⌘0)"
+          }
+        }
+      }
+    },
+    "Simultaneous downloads: %lld": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduhan bersamaan: %lld"
+          }
+        }
+      }
+    },
+    "Site Engine": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mesin Situs"
+          }
+        }
+      }
+    },
+    "Start downloads automatically": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mulai unduhan secara otomatis"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        }
+      }
+    },
+    "The disk is full.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk penuh."
+          }
+        }
+      }
+    },
+    "The download was cancelled.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduhan dibatalkan."
+          }
+        }
+      }
+    },
+    "The extension isn’t included in this build.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekstensi tidak ada di build ini."
+          }
+        }
+      }
+    },
+    "The extension notices the videos a tab plays, including embedded players and streams on sites you're signed in to, and sends the one you pick to Scoopy. Click Install, then in the browser turn on Developer mode, choose Load unpacked, and select the “Scoopy Chrome Extension” folder.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekstensi ini mencatat video yang diputar sebuah tab, termasuk player embed dan stream di situs tempat kamu login, lalu mengirim yang kamu pilih ke Scoopy. Klik Pasang, lalu di browser nyalakan Developer mode, pilih Load unpacked, dan pilih folder “Scoopy Chrome Extension”."
+          }
+        }
+      }
+    },
+    "The file couldn’t be saved: %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File tidak bisa disimpan: %@"
+          }
+        }
+      }
+    },
+    "The server responded with error %lld.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server membalas dengan galat %lld."
+          }
+        }
+      }
+    },
+    "The stream manifest couldn’t be read (%@).": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manifes stream tidak bisa dibaca (%@)."
+          }
+        }
+      }
+    },
+    "The video on this page needs your browser session": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video di halaman ini butuh sesi browser-mu"
+          }
+        }
+      }
+    },
+    "This download can’t be resumed.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduhan ini tidak bisa dilanjutkan."
+          }
+        }
+      }
+    },
+    "This kind of content isn’t supported (%@).": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jenis konten ini tidak didukung (%@)."
+          }
+        }
+      }
+    },
+    "This media is protected by DRM and can’t be downloaded.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Media ini dilindungi DRM dan tidak bisa diunduh."
+          }
+        }
+      }
+    },
+    "This page loads its video in the browser, usually after you sign in. Open it in the Guided Browser, sign in, and play the video.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halaman ini memuat videonya di browser, biasanya setelah kamu masuk (login). Buka di Browser Terpandu, masuk, lalu putar videonya."
+          }
+        }
+      }
+    },
+    "This video is private or requires signing in. Open it in the Guided Browser and sign in first.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video ini privat atau butuh login. Buka di Browser Terpandu dan masuk terlebih dahulu."
+          }
+        }
+      }
+    },
+    "This video isn’t available in your country.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video ini tidak tersedia di negaramu."
+          }
+        }
+      }
+    },
+    "This video isn’t available: %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video ini tidak tersedia: %@"
+          }
+        }
+      }
+    },
+    "Turn on Scoopy Video in Safari, then click its toolbar button or press ⌃⇧S to send the current page to Scoopy. Right-click a link to download it, or its audio only.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktifkan Scoopy Video di Safari, lalu klik tombolnya di bar alat atau tekan ⌃⇧S untuk mengirim halaman ini ke Scoopy. Klik kanan tautan untuk mengunduhnya, atau audionya saja."
+          }
+        }
+      }
+    },
+    "Unknown resolution": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resolusi tidak diketahui"
+          }
+        }
+      }
+    },
+    "Untitled": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanpa Judul"
+          }
+        }
+      }
+    },
+    "Up to 1080p": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hingga 1080p"
+          }
+        }
+      }
+    },
+    "Up to 360p": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hingga 360p"
+          }
+        }
+      }
+    },
+    "Up to 480p": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hingga 480p"
+          }
+        }
+      }
+    },
+    "Up to 4K": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hingga 4K"
+          }
+        }
+      }
+    },
+    "Up to 720p": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hingga 720p"
+          }
+        }
+      }
+    },
+    "Use yt-dlp for YouTube and 1,800+ other sites": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gunakan yt-dlp untuk YouTube dan 1.800+ situs lain"
+          }
+        }
+      }
+    },
+    "Video": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video"
+          }
+        }
+      }
+    },
+    "Video found in copied link": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video ditemukan di tautan yang disalin"
+          }
+        }
+      }
+    },
+    "Waiting for you to choose a quality": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menunggu kamu memilih kualitas"
+          }
+        }
+      }
+    },
+    "Waiting…": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menunggu…"
+          }
+        }
+      }
+    },
+    "When you copy a link anywhere, Scoopy checks it in the background and offers to download any video it finds. Nothing downloads until you choose to. Passwords copied from password managers are ignored.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saat kamu menyalin tautan di mana pun, Scoopy memeriksanya di latar belakang dan menawarkan untuk mengunduh video yang ditemukan. Tidak ada yang diunduh sebelum kamu memilih. Kata sandi yang disalin dari pengelola kata sandi diabaikan."
+          }
+        }
+      }
+    },
+    "Width": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lebar"
+          }
+        }
+      }
+    },
+    "id, en": {
+      "shouldTranslate": false
+    },
+    "the chosen quality is no longer offered": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kualitas yang dipilih sudah tidak tersedia"
+          }
+        }
+      }
+    },
+    "up to %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hingga %@"
+          }
+        }
+      }
+    },
+    "yt-dlp asks each site which formats it offers (every resolution, codec and audio track) and keeps up with site changes. Install it with `brew install yt-dlp deno`. Download only videos you have the right to save.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "yt-dlp menanyakan ke setiap situs format apa saja yang tersedia (semua resolusi, codec, dan trek audio) dan selalu mengikuti perubahan situs. Pasang dengan `brew install yt-dlp deno`. Unduh hanya video yang memang boleh kamu simpan."
+          }
+        }
+      }
+    },
+    "yt-dlp didn’t produce a file.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "yt-dlp tidak menghasilkan file."
+          }
+        }
+      }
+    },
+    "×": {
+      "shouldTranslate": false
+    },
+    "“%@” isn’t a valid link.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” bukan tautan yang valid."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,13 @@
+#!/bin/sh
+# Only branch "dev" may receive commits. "main" must stay empty.
+branch=$(git symbolic-ref --short HEAD 2>/dev/null)
+if [ "$branch" != "dev" ]; then
+  echo "BLOCKED: commit on '$branch'. Only 'dev' accepts commits." >&2
+  exit 1
+fi
+# Author must be a human, not Claude or a bot.
+ident=$(git var GIT_AUTHOR_IDENT)
+if echo "$ident" | grep -qiE 'claude|anthropic|\[bot\]|bot@|noreply@anthropic'; then
+  echo "BLOCKED: automated author detected: $ident" >&2
+  exit 1
+fi

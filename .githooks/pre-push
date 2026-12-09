@@ -1,0 +1,8 @@
+#!/bin/sh
+# Only refs/heads/dev may be pushed. Never main, never other branches or tags.
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" != "refs/heads/dev" ]; then
+    echo "BLOCKED: push to '$remote_ref'. Only 'refs/heads/dev' allowed." >&2
+    exit 1
+  fi
+done

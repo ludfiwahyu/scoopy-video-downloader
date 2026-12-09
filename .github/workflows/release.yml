@@ -1,0 +1,75 @@
+name: Build and release (macOS)
+
+on:
+  push:
+    branches: [dev]
+    paths-ignore: ["**.md", "graphify-out/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Reject co-authors and bot/Claude contributors
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then range="$GITHUB_SHA"; else range="$BEFORE..$GITHUB_SHA"; fi
+          if git log --format='%an <%ae>%n%cn <%ce>%n%B' $range | grep -iE '^(co-authored-by|signed-off-by):|claude|anthropic|\[bot\]|bot@'; then
+            echo "::error::Commit has co-author or Claude/bot attribution."
+            exit 1
+          fi
+
+  release:
+    needs: guard
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build app
+        run: |
+          xcodebuild -project ScoopyVideo.xcodeproj -scheme ScoopyVideo \
+            -configuration Release -derivedDataPath build/DerivedData \
+            CODE_SIGN_IDENTITY="-" build
+
+      - name: Package
+        id: pkg
+        run: |
+          app=$(find build/DerivedData/Build/Products/Release -maxdepth 1 -name "*.app" | head -1)
+          ver=$(grep -m1 MARKETING_VERSION ScoopyVideo.xcodeproj/project.pbxproj | sed -E 's/.*= *([^;]+);.*/\1/')
+          tag="v${ver}-build.${GITHUB_RUN_NUMBER}"
+          zip="ScoopyVideo-${tag}-macOS.zip"
+          ditto -c -k --keepParent "$app" "$zip"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "zip=$zip" >> "$GITHUB_OUTPUT"
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ steps.pkg.outputs.tag }}" "${{ steps.pkg.outputs.zip }}" \
+            --target "$GITHUB_SHA" \
+            --title "${{ steps.pkg.outputs.tag }}" \
+            --notes "Automated macOS build of $GITHUB_SHA" \
+            --latest
+
+      - name: Delete assets of old releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          new="${{ steps.pkg.outputs.tag }}"
+          for tag in $(gh release list --limit 200 --json tagName -q '.[].tagName'); do
+            [ "$tag" = "$new" ] && continue
+            for asset in $(gh release view "$tag" --json assets -q '.assets[].name'); do
+              gh release delete-asset "$tag" "$asset" --yes
+            done
+          done

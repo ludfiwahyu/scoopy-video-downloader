@@ -1,0 +1,6 @@
+#!/bin/sh
+# Reject trailers/lines that would create co-authors or bot contributors.
+if grep -qiE '^(co-authored-by|signed-off-by):|generated with.*claude|claude\.com/claude-code|noreply@anthropic\.com' "$1"; then
+  echo "BLOCKED: commit message has co-author/Claude/bot attribution. Remove it." >&2
+  exit 1
+fi

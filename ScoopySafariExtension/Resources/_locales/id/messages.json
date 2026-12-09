@@ -1,0 +1,10 @@
+{
+  "extension_name": { "message": "Scoopy Video" },
+  "extension_description": { "message": "Kirim video dari Safari ke Scoopy Video untuk diunduh." },
+  "action_title": { "message": "Unduh dengan Scoopy Video" },
+  "command_send_tab": { "message": "Kirim halaman ini ke Scoopy Video" },
+  "menu_download_link": { "message": "Unduh Tautan dengan Scoopy" },
+  "menu_download_link_audio": { "message": "Unduh Audio Tautan dengan Scoopy" },
+  "menu_download_page": { "message": "Unduh Video di Halaman Ini dengan Scoopy" },
+  "menu_download_page_audio": { "message": "Unduh Audio di Halaman Ini dengan Scoopy" }
+}

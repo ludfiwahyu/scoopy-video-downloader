@@ -1,0 +1,10 @@
+{
+  "extension_name": { "message": "Scoopy Video" },
+  "extension_description": { "message": "Send videos from Safari to Scoopy Video for downloading." },
+  "action_title": { "message": "Download with Scoopy Video" },
+  "command_send_tab": { "message": "Send the current page to Scoopy Video" },
+  "menu_download_link": { "message": "Download Link with Scoopy" },
+  "menu_download_link_audio": { "message": "Download Link Audio with Scoopy" },
+  "menu_download_page": { "message": "Download Video on This Page with Scoopy" },
+  "menu_download_page_audio": { "message": "Download Audio on This Page with Scoopy" }
+}

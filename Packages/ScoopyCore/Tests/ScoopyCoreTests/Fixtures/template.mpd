@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MPD xmlns="urn:mpeg:dash:schema:mpd:2011" type="static" mediaPresentationDuration="PT20S" minBufferTime="PT2S">
+  <BaseURL>https://media.example.com/movie/</BaseURL>
+  <Period id="1">
+    <AdaptationSet mimeType="video/mp4" segmentAlignment="true">
+      <SegmentTemplate media="$RepresentationID$/seg-$Number%05d$.m4s" initialization="$RepresentationID$/init.mp4" startNumber="1" timescale="1000" duration="4000"/>
+      <Representation id="v1080" bandwidth="4800000" width="1920" height="1080" codecs="avc1.640028" frameRate="30000/1001"/>
+      <Representation id="v480" bandwidth="1000000" width="854" height="480" codecs="avc1.4d401e" frameRate="25"/>
+    </AdaptationSet>
+    <AdaptationSet mimeType="audio/mp4" lang="en">
+      <Role schemeIdUri="urn:mpeg:dash:role:2011" value="main"/>
+      <SegmentTemplate media="$RepresentationID$/$Time$.m4s" initialization="$RepresentationID$/init.mp4" timescale="48000">
+        <SegmentTimeline>
+          <S t="0" d="192000" r="3"/>
+          <S d="192000" r="-1"/>
+        </SegmentTimeline>
+      </SegmentTemplate>
+      <Representation id="a128" bandwidth="128000" codecs="mp4a.40.2"/>
+    </AdaptationSet>
+    <AdaptationSet mimeType="text/vtt" lang="en">
+      <Representation id="sub" bandwidth="1000"><BaseURL>subs/en.vtt</BaseURL></Representation>
+    </AdaptationSet>
+    <AdaptationSet mimeType="video/mp4">
+      <ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"/>
+      <Representation id="v4k-drm" bandwidth="16000000" width="3840" height="2160" codecs="hvc1.2.4.L153"/>
+    </AdaptationSet>
+  </Period>
+</MPD>

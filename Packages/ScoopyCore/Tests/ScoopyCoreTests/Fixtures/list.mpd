@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<MPD xmlns="urn:mpeg:dash:schema:mpd:2011" type="static" mediaPresentationDuration="PT8S">
+  <Period>
+    <AdaptationSet mimeType="video/webm">
+      <Representation id="vp9" bandwidth="900000" width="1280" height="720" codecs="vp09.00.31.08">
+        <BaseURL>https://media.example.com/clip.webm</BaseURL>
+        <SegmentList>
+          <Initialization sourceURL="clip.webm" range="0-499"/>
+          <SegmentURL media="clip.webm" mediaRange="500-1499"/>
+          <SegmentURL media="clip.webm" mediaRange="1500-2999"/>
+        </SegmentList>
+      </Representation>
+    </AdaptationSet>
+    <AdaptationSet mimeType="audio/webm">
+      <Representation id="opus" bandwidth="96000" codecs="opus">
+        <BaseURL>https://media.example.com/clip-audio.webm</BaseURL>
+        <SegmentBase indexRange="0-200"/>
+      </Representation>
+    </AdaptationSet>
+  </Period>
+</MPD>

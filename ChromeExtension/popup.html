@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Videos on This Page</h1>
+    <p id="subtitle">Play the video, and it appears here.</p>
+  </header>
+  <ul id="list" aria-label="Detected videos"></ul>
+  <div id="empty" hidden>
+    <p class="empty-title">No videos yet</p>
+    <p class="empty-body">Start playing the video on this page. Embedded players (YouTube, Vimeo, Bunny…) and streams show up here.</p>
+  </div>
+  <footer>
+    <button id="send-page" class="secondary">Download This Page</button>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
