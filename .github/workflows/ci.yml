@@ -1,0 +1,78 @@
+name: CI
+
+on:
+  push:
+    branches: [dev]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  source-branch:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Main only accepts PRs from dev
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+        run: |
+          if [ "$HEAD_REF" != "dev" ] || [ "$HEAD_REPO" != "$GITHUB_REPOSITORY" ]; then
+            echo "::error::PR to main must come from branch dev of this repo (got $HEAD_REPO:$HEAD_REF)."
+            exit 1
+          fi
+
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Enforce Conventional Commits
+        env:
+          BEFORE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [ -n "$PR_BASE" ]; then range="$PR_BASE..$PR_HEAD"
+          elif [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then range="$GITHUB_SHA"
+          else range="$BEFORE..$GITHUB_SHA"; fi
+          re='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-z0-9._/-]+\))?!?: [^ ].*[^.]$'
+          bad=0
+          for sha in $(git rev-list --no-merges $range); do
+            s=$(git log -1 --format=%s $sha)
+            if ! echo "$s" | grep -qE "$re" || [ ${#s} -gt 72 ]; then echo "::error::Bad subject ($sha): $s"; bad=1; fi
+          done
+          exit $bad
+
+      - name: Reject co-authors and bot/Claude contributors
+        env:
+          BEFORE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [ -n "$PR_BASE" ]; then range="$PR_BASE..$PR_HEAD"
+          elif [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then range="$GITHUB_SHA"
+          else range="$BEFORE..$GITHUB_SHA"; fi
+          if git log --format='%an <%ae>%n%cn <%ce>%n%B' $range | grep -iE '^(co-authored-by|signed-off-by):|claude|anthropic|\[bot\]|bot@'; then
+            echo "::error::Commit has co-author or Claude/bot attribution."
+            exit 1
+          fi
+
+  build:
+    needs: guard
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build app
+        run: |
+          xcodebuild -project ScoopyVideo.xcodeproj -scheme ScoopyVideo \
+            -configuration Release -derivedDataPath build/DerivedData \
+            CODE_SIGN_IDENTITY="-" build
