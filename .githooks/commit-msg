@@ -4,3 +4,14 @@ if grep -qiE '^(co-authored-by|signed-off-by):|generated with.*claude|claude\.co
   echo "BLOCKED: commit message has co-author/Claude/bot attribution. Remove it." >&2
   exit 1
 fi
+
+# Conventional Commits: type(scope)!: subject
+subject=$(head -n1 "$1")
+case "$subject" in "Merge "*) exit 0 ;; esac
+pattern='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-z0-9._/-]+\))?!?: [^ ].*[^.]$'
+if ! echo "$subject" | grep -qE "$pattern" || [ ${#subject} -gt 72 ]; then
+  echo "BLOCKED: bad commit subject: $subject" >&2
+  echo "Format: <type>(<scope>)<!>: <subject>  (max 72 chars, no trailing period)" >&2
+  echo "Types: feat fix docs style refactor perf test build ci chore revert. See .github/COMMIT_CONVENTION.md" >&2
+  exit 1
+fi
